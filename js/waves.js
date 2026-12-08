@@ -8,13 +8,23 @@ let scene;
 let renderer;
 let particles;
 let count = 0;
+let isVisible = true;
 
 init();
 animate();
 
 function init() {
     const container = document.createElement("div");
-    document.getElementById("header_id").appendChild(container);
+    const header = document.getElementById("header_id");
+    header.appendChild(container);
+
+    const visibilityObserver = new IntersectionObserver(
+        (entries) => {
+            isVisible = entries[0].isIntersecting;
+        },
+        { threshold: 0 }
+    );
+    visibilityObserver.observe(header);
 
     camera = new THREE.PerspectiveCamera(
         120,
@@ -78,6 +88,11 @@ function onWindowResize() {
 
 function animate() {
     requestAnimationFrame(animate);
+
+    if (!isVisible) {
+        return;
+    }
+
     render();
 }
 
