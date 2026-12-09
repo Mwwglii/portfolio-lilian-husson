@@ -7,7 +7,7 @@
     <meta name="description" content="Portfolio de Lilian HUSSON, étudiant en BTS SIO option SISR au Lycée Robert Schuman de Metz.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Sulphur+Point:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Sulphur+Point:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,7 +18,7 @@
             <li><a href="#a_propos">À propos</a></li>
             <li><a href="#comp">Compétences</a></li>
             <li><a href="#projet">Projets</a></li>
-            <li><a href="#tableau">Tableau E5</a></li>
+            <li><a href="#tableau">Synthèse</a></li>
             <li><a href="#exp">Expériences</a></li>
         </ul>
     </nav>
@@ -36,10 +36,13 @@
 
     <main>
         <section id="a_propos">
-            <h2>À propos.</h2>
+            <div class="section-header">
+                <h2>À propos</h2>
+                <p class="section-lead">Parcours, formation BTS SIO SISR et contexte du portfolio E5.</p>
+            </div>
             <div id="propos_cont">
                 <p id="desc">
-                    &nbsp;&nbsp;&nbsp;Bonjour et bienvenue sur mon portfolio.
+                    Bonjour et bienvenue sur mon portfolio.
                     <br><br>
                     Je m'appelle Lilian Husson, j'ai 19 ans et je suis originaire de Maizières-lès-Metz.
                     <br><br>
@@ -63,96 +66,85 @@
         </section>
 
         <section id="comp">
-            <h2>Mes compétences.</h2>
+            <div class="section-header">
+                <h2>Compétences</h2>
+                <p class="section-lead">Domaines techniques travaillés pendant la formation et les projets SISR.</p>
+            </div>
 
-            <div id="comp_div">
-                <h3>Compétences techniques SISR</h3>
-                <div id="comp_img" class="comp_tech">
-                    <figure><div class="skill-icon lang-icon" aria-hidden="true">AD</div><figcaption>Active Directory / GPO</figcaption></figure>
-                    <figure><div class="skill-icon lang-icon" aria-hidden="true">HV</div><figcaption>Hyper-V / virtualisation</figcaption></figure>
-                    <figure><div class="skill-icon lang-icon" aria-hidden="true">SW</div><figcaption>Commutation / VLAN</figcaption></figure>
-                    <figure><div class="skill-icon lang-icon" aria-hidden="true">RT</div><figcaption>Routage / HSRP / RIP</figcaption></figure>
-                    <figure><div class="skill-icon lang-icon" aria-hidden="true">LX</div><figcaption>Linux / Apache / DNS</figcaption></figure>
-                    <figure><div class="skill-icon lang-icon" aria-hidden="true">SN</div><figcaption>SNMP / PRTG</figcaption></figure>
+            <div class="comp-block">
+                <h3>Techniques</h3>
+                <div class="competence-grid">
+                    <article class="competence-item">
+                        <span class="competence-item__index">01</span>
+                        <h4>Réseaux</h4>
+                        <p>VLAN, trunks 802.1Q, commutation, routage inter-VLAN, HSRP, RIP, STP, LACP et tests de connectivité.</p>
+                    </article>
+                    <article class="competence-item">
+                        <span class="competence-item__index">02</span>
+                        <h4>Systèmes</h4>
+                        <p>Windows Server 2016, Active Directory, DNS, DHCP, GPO, PowerShell, comptes, groupes et partages NTFS.</p>
+                    </article>
+                    <article class="competence-item">
+                        <span class="competence-item__index">03</span>
+                        <h4>Linux &amp; Web</h4>
+                        <p>Debian, DNS, Apache, PHP, MySQL/MariaDB, HTTPS et déploiement de services web sécurisés.</p>
+                    </article>
+                    <article class="competence-item">
+                        <span class="competence-item__index">04</span>
+                        <h4>Supervision</h4>
+                        <p>PRTG, iReasoning, SNMP, ICMP, capteurs, alertes et suivi des équipements du labo.</p>
+                    </article>
+                    <article class="competence-item">
+                        <span class="competence-item__index">05</span>
+                        <h4>Support &amp; parc</h4>
+                        <p>OCS Inventory, GLPI, inventaire, logique tickets, diagnostics et assistance utilisateurs.</p>
+                    </article>
+                    <article class="competence-item">
+                        <span class="competence-item__index">06</span>
+                        <h4>Virtualisation</h4>
+                        <p>Hyper-V, création de VM, commutateurs virtuels et environnements de test.</p>
+                    </article>
                 </div>
             </div>
 
-            <div id="comp_div">
-                <h3>Qualités personnelles</h3>
-                <div id="comp_img">
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">✓</div>
-                        <figcaption>Respect des consignes</figcaption>
-                    </figure>
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">👥</div>
-                        <figcaption>Esprit d'équipe</figcaption>
-                    </figure>
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">⚡</div>
-                        <figcaption>Autonomie</figcaption>
-                    </figure>
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">♥</div>
-                        <figcaption>Empathie</figcaption>
-                    </figure>
-                </div>
-            </div>
-
-            <div id="comp_div">
-                <h3>Langues</h3>
-                <div id="comp_img" class="comp_langues">
-                    <figure>
-                        <div class="skill-icon lang-icon" aria-hidden="true">EN</div>
-                        <figcaption>Anglais — Intermédiaire</figcaption>
-                    </figure>
-                    <figure>
-                        <div class="skill-icon lang-icon" aria-hidden="true">DE</div>
-                        <figcaption>Allemand — Notions</figcaption>
-                    </figure>
-                </div>
-            </div>
-
-            <div id="comp_div">
-                <h3>Centres d'intérêt</h3>
-                <div id="comp_img">
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">🏃</div>
-                        <figcaption>Sport</figcaption>
-                    </figure>
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">💻</div>
-                        <figcaption>Informatique</figcaption>
-                    </figure>
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">✈</div>
-                        <figcaption>Voyages</figcaption>
-                    </figure>
-                    <figure>
-                        <div class="skill-icon" aria-hidden="true">🎢</div>
-                        <figcaption>Parcs d'attractions</figcaption>
-                    </figure>
+            <div class="comp-block">
+                <h3>Qualités · Langues · Intérêts</h3>
+                <div class="soft-grid">
+                    <span class="soft-chip">Respect des consignes</span>
+                    <span class="soft-chip">Esprit d'équipe</span>
+                    <span class="soft-chip">Autonomie</span>
+                    <span class="soft-chip">Empathie</span>
+                    <span class="soft-chip">Anglais — Intermédiaire</span>
+                    <span class="soft-chip">Allemand — Notions</span>
+                    <span class="soft-chip">Sport</span>
+                    <span class="soft-chip">Informatique</span>
+                    <span class="soft-chip">Voyages</span>
+                    <span class="soft-chip">Parcs d'attractions</span>
                 </div>
             </div>
         </section>
 
         <section id="projet">
-            <h2>Mes projets.</h2>
-            <p class="section-lead">
-                Réalisations BTS SIO SISR documentées dans mon Drive E5.
-                Chaque carte ouvre le dossier Google Drive correspondant.
-            </p>
+            <div class="section-header">
+                <h2>Projets</h2>
+                <p class="section-lead">
+                    Réalisations BTS SIO SISR documentées dans mon Drive E5.
+                    Chaque fiche ouvre le dossier Google Drive correspondant.
+                </p>
+            </div>
             <div id="projets_container"></div>
             <p class="projets-empty">Chargement des projets…</p>
         </section>
 
         <section id="tableau">
-            <h2>Tableau de synthèse E5.</h2>
-            <p class="section-lead">
-                Tableau des réalisations et compétences du bloc
-                « Support et mise à disposition de services informatiques ».
-                Les croix sont chargées depuis l’export de mon fichier Excel Drive.
-            </p>
+            <div class="section-header">
+                <h2>Synthèse E5</h2>
+                <p class="section-lead">
+                    Tableau des réalisations et compétences du bloc
+                    « Support et mise à disposition de services informatiques ».
+                    Les croix sont chargées depuis l’export de mon fichier Excel Drive.
+                </p>
+            </div>
             <div id="tableau_competences" class="tableau-wrap"></div>
             <p id="tableau_meta" class="tableau-meta"></p>
             <p class="tableau-links">
@@ -163,7 +155,10 @@
         </section>
 
         <section id="exp">
-            <h2>Mes expériences.</h2>
+            <div class="section-header">
+                <h2>Expériences</h2>
+                <p class="section-lead">Stage et jobs étudiants.</p>
+            </div>
 
             <article class="experience">
                 <h5>Républicain Lorrain — Woippy</h5>
