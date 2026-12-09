@@ -1,0 +1,327 @@
+{
+  "updated": "2026-12-09T16:43:58",
+  "source_excel": "G:\\Mon Drive\\E5_HUSSON_Lilian\\E5_LILIAN_HUSSON_tableau de synthese.xlsx",
+  "source_excel_drive": "https://drive.google.com/file/d/1tb91QzqJWElj8__tYLRm6tg841m2AMBy/view",
+  "portfolio_url": "https://mwwglii.github.io/portfolio-lilian-husson/",
+  "competences_labels": {
+    "patrimoine": "Gérer le patrimoine informatique",
+    "incidents": "Répondre aux incidents et aux demandes d’assistance et d’évolution",
+    "presence_ligne": "Développer la présence en ligne de l’organisation",
+    "projet": "Travailler en mode projet",
+    "service": "Mettre à disposition des utilisateurs un service informatique",
+    "dev_pro": "Organiser son développement professionnel"
+  },
+  "projects": [
+    {
+      "id": "p1",
+      "titre": "Projet 1 : installation et configuration du poste de travail",
+      "periode": "03/09/2025 au 03/09/2025",
+      "resume": "Installation/configuration d'un poste (proxy, comptes, session, inventaire matériel).",
+      "technologies": [
+        "Windows 10",
+        "Proxy",
+        "msinfo32",
+        "Hyper-V (présence)"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/12_ZSN6XQwWasWJ7Nr2e0rX4VaOrcuO_v",
+      "folder": "Projet1 - poste de travail"
+    },
+    {
+      "id": "p2",
+      "titre": "Projet 2 : Installation de VM et de systèmes d'exploitation",
+      "periode": "15/09/2025 au 17/09/2025",
+      "resume": "Activation Hyper-V, commutateur interne, installation d'une VM Windows 10.",
+      "technologies": [
+        "Hyper-V",
+        "Windows 10",
+        "Commutateur virtuel"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1ccDhVzXbb8VjA8V8vPhkC9x53WO1rGGB",
+      "folder": "Projet2 - VM et systemes"
+    },
+    {
+      "id": "p3",
+      "titre": "Projet 3 : Mise en place et administration W2016",
+      "periode": "03/12/2025 au 03/12/2025",
+      "resume": "Installation serveur W2016, rôles AD/DNS/DHCP/partages et gestion des droits.",
+      "technologies": [
+        "Hyper-V",
+        "Windows Server 2016",
+        "AD DS",
+        "DNS",
+        "DHCP",
+        "Partages"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1lRV3hb5JsFANmjmut5uYwKc48uOBpJxw",
+      "folder": "Projet4 - commutation (CR W2016) / Projet W2016"
+    },
+    {
+      "id": "p4",
+      "titre": "Projet 4 : Concepts et configuration de base de la commutation",
+      "periode": "05/03/2026 au 05/03/2026",
+      "resume": "Initialisation, sécurisation et documentation de commutateurs Cisco (console PuTTY).",
+      "technologies": [
+        "Cisco Catalyst 2960 / SG300",
+        "PuTTY",
+        "TFTP",
+        "CLI Cisco"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/15xwjHHwSfgW5Cpsl9vER_9T_I9OiqQ63",
+      "folder": "Projet3 - commutation"
+    },
+    {
+      "id": "p5",
+      "titre": "Projet 5 : VLAN inter-commutateur",
+      "periode": "26/03/2026 au 26/03/2026",
+      "resume": "Création de VLAN, trunks 802.1Q et vérification de la segmentation logique.",
+      "technologies": [
+        "VLAN",
+        "802.1Q",
+        "Trunk",
+        "Cisco IOS"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1Muhmh6afyHdC90zJ7c-cgHoQuS_WXmF4",
+      "folder": "Projet5 - VLAN inter-commutateurs"
+    },
+    {
+      "id": "p6",
+      "titre": "Projet 6 : Routage InterVlan",
+      "periode": "02/04/2026 au 02/04/2026",
+      "resume": "Routage inter-VLAN (router-on-a-stick) et tests de connectivité entre VLAN.",
+      "technologies": [
+        "Router-on-a-stick",
+        "Sous-interfaces",
+        "802.1Q",
+        "Cisco"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1TFdaTZoNAexDpA8kgrnMXki3aVyheBU_",
+      "folder": "Projet6 - routage InterVLAN"
+    },
+    {
+      "id": "p7",
+      "titre": "Projet 7 : OCS_GLPI",
+      "periode": "semaines 20-21 (2026)",
+      "resume": "Inventaire parc avec OCS, découverte GLPI et logique de gestion d'incidents.",
+      "technologies": [
+        "OCS Inventory",
+        "GLPI",
+        "Agents Windows",
+        "ITSM"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/17WAex4Qvo7R8Od-zvvIGAXOtIdilCukl",
+      "folder": "Projet 7 OCS GLPI"
+    },
+    {
+      "id": "p8",
+      "titre": "Projet Silvia : maquettage d'infrastructure réseau (Packet Tracer)",
+      "periode": "16/09/2026 au 05/10/2026",
+      "resume": "Maquette complète Packet Tracer (îlots, adressage, commutation/routage) et compte rendu.",
+      "technologies": [
+        "Cisco Packet Tracer",
+        "VLAN",
+        "Routage",
+        "Adressage IPv4"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1mTsPb6ZSSJSSdJ7LQbi045KO5JrFsqyu",
+      "folder": "SEMAINE3 et 4 Routage / Projet Silvia"
+    },
+    {
+      "id": "p9",
+      "titre": "Projet 21 : redondance STP et agrégation LACP",
+      "periode": "02/09/2026 au 11/09/2026",
+      "resume": "Mise en place STP/RSTP et LACP sur commutateurs physiques pour éviter les boucles et agréger les liens.",
+      "technologies": [
+        "RSTP/STP",
+        "LACP",
+        "Cisco SG300",
+        "HP",
+        "Baie Hyper-V"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1mB3Fj-F-RCj3Zf1oM5P_elVBQ6dsjs5c",
+      "folder": "HL_Projet21"
+    },
+    {
+      "id": "p10",
+      "titre": "Suite Projet 21 : haute disponibilité HSRP et routage RIP v2",
+      "periode": "30/09/2026 au 30/09/2026",
+      "resume": "Passerelle redondante HSRP (.254) sur plusieurs VLAN et routage RIP v2 entre deux routeurs.",
+      "technologies": [
+        "HSRP",
+        "RIPv2",
+        "Cisco 1700",
+        "VLAN",
+        "ip helper-address"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1HuoMUarA13Actv0wAdWQ0_Pe-Lddngex",
+      "folder": "SEMAINE5 et 6 hsrp rip wlan"
+    },
+    {
+      "id": "p11",
+      "titre": "Projet 22 : Active Directory, OU, utilisateurs PowerShell et GPO",
+      "periode": "11/2026",
+      "resume": "2e DC ecole.ni, OU Marseille, import utilisateurs CSV/PowerShell, partages NTFS et GPO redirection Documents.",
+      "technologies": [
+        "Windows Server 2016",
+        "AD DS",
+        "PowerShell",
+        "GPO",
+        "NTFS",
+        "DNS"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1eLHkrJiPylMnnd3xViCMsJaZo_oYvGrL",
+      "folder": "HL_Projet 22"
+    },
+    {
+      "id": "p12",
+      "titre": "Projet 23 : serveur web sécurisé (Linux / DNS / Apache / HTTPS)",
+      "periode": "11/2026",
+      "resume": "Déploiement d'un serveur Linux (serwebsecu) : DNS, vhosts web, SGBD et HTTPS d'après documentation.",
+      "technologies": [
+        "Debian",
+        "Hyper-V",
+        "DNS",
+        "Apache",
+        "MySQL/MariaDB",
+        "HTTPS",
+        "PHP"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1c1ION88Ez2j2e3sHFbYZx5IWsAwH-AjE",
+      "folder": "HL_Projet23 / SEMAINE9 Serveur web securise"
+    },
+    {
+      "id": "p13",
+      "titre": "Projet 24 : supervision réseau SNMP / PRTG / iReasoning",
+      "periode": "02/12/2026 au 08/12/2026",
+      "resume": "Supervision Ping/SNMP (serveur + switch S12), diagnostic VLAN 99 ; périmètre multi-équipements partiellement limité.",
+      "technologies": [
+        "PRTG",
+        "iReasoning MIB Browser",
+        "SNMP",
+        "Hyper-V",
+        "Cisco SF300/SF350"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "projet",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1zx0rKgqyY2S_Sie9FzVfinolNYTd1gBM",
+      "folder": "HL_Projet24"
+    },
+    {
+      "id": "p14",
+      "titre": "Stage 1 : Help Desk / support - Républicain Lorrain (Woippy)",
+      "periode": "11/05/2026 au 12/06/2026",
+      "resume": "Stage support / help desk : cycle incident, procédures, découverte du parc réel.",
+      "technologies": [
+        "Help Desk",
+        "Support utilisateurs",
+        "Parc informatique"
+      ],
+      "competences": [
+        "patrimoine",
+        "incidents",
+        "service",
+        "dev_pro"
+      ],
+      "drive": "https://drive.google.com/drive/folders/1WbTIWlBLVvBh6a9S-PhfwwDZctsPsFMW",
+      "folder": "E5_HUSSON_LILIAN_Stages"
+    }
+  ],
+  "non_retenus": [
+    {
+      "nom": "SEMAINE DHCP - relais",
+      "raison": "Dossier de cours/labs Packet Tracer et TP complétés, mais pas de compte-rendu personnel structuré type E5 comparable aux autres projets.",
+      "drive": "https://drive.google.com/drive/folders/1e6Zq4RBXeoAdZXtdPMoSGU5vW8xxQEZn"
+    },
+    {
+      "nom": "SEMAINE6 et 7 acl DS1",
+      "raison": "Nombreux labs/Packet Tracer ACL réalisés ; pas de CR personnel dédié pour justifier une ligne de réalisation E5 autonome.",
+      "drive": "https://drive.google.com/drive/folders/1tBH9_1utlbUd1KoR5KpNIW0Khw4oupjP"
+    }
+  ]
+}

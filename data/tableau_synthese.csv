@@ -1,0 +1,15 @@
+realisation;periode;gerer_patrimoine;repondre_incidents;presence_ligne;mode_projet;mettre_service;dev_professionnel
+Projet 1 : installation et configuration du poste de travail;03/09/2025 au 03/09/2025;X;X;;X;X;X
+Projet 2 : Installation de VM et de systèmes d'exploitation;15/09/2025 au 17/09/2025;X;X;;;X;X
+Projet 3 : Mise en place et administration W2016;03/12/2025 au 03/12/2025;X;X;;;X;X
+Projet 4 : Concepts et configuration de base de la commutation;05/03/2026 au 05/03/2026;X;X;;X;X;X
+Projet 5 : VLAN inter-commutateur;26/03/2026 au 26/03/2026;X;X;;X;X;X
+Projet 6 : Routage InterVlan;02/04/2026 au 02/04/2026;X;X;;X;X;X
+Projet 7 : OCS_GLPI;semaines 20-21 (2026);X;X;;X;X;X
+Projet Silvia : maquettage d'infrastructure réseau (Packet Tracer);16/09/2026 au 05/10/2026;X;X;;X;X;X
+Projet 21 : redondance STP et agrégation LACP;02/09/2026 au 11/09/2026;X;X;;X;X;X
+Suite Projet 21 : haute disponibilité HSRP et routage RIP v2;30/09/2026 au 30/09/2026;X;X;;X;X;X
+Projet 22 : Active Directory, OU, utilisateurs PowerShell et GPO;11/2026;X;X;;X;X;X
+Projet 23 : serveur web sécurisé (Linux / DNS / Apache / HTTPS);11/2026;X;X;;X;X;X
+Projet 24 : supervision réseau SNMP / PRTG / iReasoning;02/12/2026 au 08/12/2026;X;X;;X;X;X
+Stage 1 : Help Desk / support - Républicain Lorrain (Woippy);11/05/2026 au 12/06/2026;X;X;;;X;X
